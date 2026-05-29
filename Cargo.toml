@@ -1,0 +1,16 @@
+[package]
+name = "sediment"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+license = "MIT"
+description = "An LSM-tree storage engine in Rust: WAL, bloom-filtered SSTables, leveled compaction, ordered scans, and crash recovery. Zero dependencies."
+repository = "https://github.com/Vinayak0090/sediment"
+readme = "README.md"
+keywords = ["database", "lsm-tree", "key-value", "storage-engine", "embedded"]
+categories = ["database-implementations", "data-structures"]
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
